@@ -70,6 +70,22 @@ h3 {
 .dropdown-item {
   font-size: 13px;
 }
+.aa-DetachedOverlay .aa-Panel, #quarto-search-results .aa-Panel {
+	font-family: 'JetBrains Mono';
+	font-size: 12px;
+	color: #797593 !important;
+}
+:is(.aa-DetachedOverlay, #quarto-search-results) li.aa-Item[aria-selected="true"] :is(.search-item, .search-item.search-result-more) {
+  background-color: #ebbcba;
+  color: #403d52;
+}
+:is(.aa-DetachedOverlay, #quarto-search-results) li.aa-Item[aria-selected="true"] .search-item :is(.search-result-section, .search-result-text, .search-result-title-container, .search-result-text-container, mark.search-match, .mark.search-match) {
+  background-color: transparent;
+  color: inherit;
+}
+:is(.aa-DetachedOverlay, #quarto-search-results) li.aa-Item[aria-selected="true"] .search-match {
+  text-decoration: underline;
+}
 
 .b {
   font-weight: 800;
