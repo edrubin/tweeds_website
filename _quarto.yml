@@ -5,6 +5,7 @@ project:
 website:
   title: "tweeds"
   favicon: images/duck/yellow-duck-512.png
+  google-analytics: "G-VZFS9N073G"
   navbar:
     left:
       - href: index.qmd
