@@ -1,0 +1,49 @@
+---
+title: "faq"
+---
+
+[> q:]{.b} [how is tweeds different from other conferences and workshops?]{.it}
+
+we're aiming to focus tweeds on the tools, methods and data that are relevant to environmental economics/policy/science/studies. in most conferences, you give a quick nod to your data and methods (and ignore the tools). in this workshop, we want to focus on the tools, methods, and data that make research possible.
+
+we're hoping that this focus leads us to many conversations (e.g., workflow, visualization, technique, reproducibility) that are less common in more "traditional" conferences.
+
+[> q:]{.b} [is there an attendance/registration fee?]{.it}
+
+\$100 for students; \$300 for everyone else.
+
+[> q:]{.b} [will there be a pre- or post-conference mini-workshop that features more hands-on talks, methods, and tools?]{.it}
+
+probably not this year, but we're open to suggestions!
+
+[> q:]{.b} [can i present a software package/data product?]{.it}
+
+yes! please apply to present. we're really hoping to feature these types of presentations.
+
+[> q:]{.b} [it seems like the organizers are all economists; is tweeds open to non-economists?]{.it}
+
+[emphatically] yes! we really want tweeds to bring together a diverse group of people working on topics related to the environment, data science, and/or economics.
+
+[> q:]{.b} [can i apply to simply attend?]{.it}
+
+certainly! please apply. however, if we run out of space, we will likely give preference to applicants who are willing to present.
+
+[> q:]{.b} [what is the presentation format?]{.it}
+
+full presentations will last 20–30 minutes (tbd). lightning talks will last 5 minutes.
+
+[> q:]{.b} [will there be funding for travel and lodging?]{.it}
+
+we hope to offer several modest fellowships for individual who demonstrate need or who come from historically under-represented groups. apply through the normal application page. see the logistics page for more information about lodging and food (including discounted rates for nearby hotels).
+
+[> q:]{.b} [how often will tweeds meet?]{.it}
+
+annually (with your help).
+
+[> q:]{.b} [who thought of the name?]{.it}
+
+ed. someone proposed _practicum in environmental economics and data science_, but we decided to go in a different direction.
+
+[> q:]{.b} [other questions?]{.it}
+
+please contact <a href="mailto:edwardr@uoregon.edu?Subject=TWEEDS" class="email" target="_blank">ed rubin</a> with any additional questions.

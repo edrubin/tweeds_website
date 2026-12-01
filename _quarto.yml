@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: "."
+
+website:
+  title: "tweeds"
+  favicon: images/duck/yellow-duck-512.png
+  navbar:
+    left:
+      - href: index.qmd
+        text: home
+      - href: about.qmd
+        text: about
+      - href: faq.qmd
+        text: faq
+      - href: logistics.qmd
+        text: logistics
+      - href: program.qmd
+        text: program
+    right:
+      - icon: github
+        href: https://github.com/edrubin
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

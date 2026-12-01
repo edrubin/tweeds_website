@@ -1,0 +1,47 @@
+---
+title: ""
+toc: false
+lightbox: true
+resources:
+  - images/sat/*.webp
+---
+
+:::: {.home-layout}
+
+::: {.home-copy}
+
+[tweeds]{.h1 class=title}
+
+(noun; acronym) the workshop in environmental economics and data science(s)
+
+<!-- also: garments made of tweed -->
+
+### join
+
+in [portland, oregon]{.b} on [april 22–23]{.b} (2027) for the the next iteration of tweeds—an intimate workshop/conference focused on the methodological frontiers of environmental economics, environmental sciences, and data science
+
+this year's keynote: [dan hammer](https://www.danham.me/r/), co-founder of [LGND](https://legend.earth/)/[Clay](https://madewithclay.org/)/[Ode](https://ode.partners/en) and national geographic explorer
+
+### details
+
+submissions for talks will open mid-december 2026 and close 15 january 2027
+
+registration will follow shortly thereafter,
+<br>\$100 for students; \$300 for everyone else
+
+for more information, see [faq](faq), [logistics](logistics), or [past programs](program)
+
+[contact ed rubin](mailto:edward@uoregon.edu) with any questions
+
+:::
+
+```{r}
+#| echo: false
+#| output: asis
+source("scripts/satellite-gallery.R", local = TRUE)
+satellite_gallery("photos/sat", "images/sat")
+```
+
+::::
+
+<script src="scripts/satellite-gallery.js" defer></script>

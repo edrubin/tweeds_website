@@ -1,0 +1,97 @@
+---
+title: "what/why?"
+---
+
+[tweeds]{.b} is the workshop in environmental economics and/or data science.
+
+our sixth (somewhat annual) meeting will be in portland, oregon; 22–23 april 2027.
+
+during these two days, workshop participants will hear from experts in data-science tools and methods—machine learning, remote sensing, natural language processing, cloud computing, geospatial data analysis—and applied environmental economics—including climate change, energy policy, environmental justice, transportation, and the interchange between air/water quality and health.
+
+<!-- in one set of talks, presenters will focus on the actual methods and tools that they develop and use. in the second set of talks, presenters will display more complete projects that depict how these methods and tools help us learn about the nexus between the environment, the economy, and policy. -->
+
+:::: {.columns}
+
+::: {.column width="45%"}
+[> why should economists care?]{.b}
+
+contributions in economics increasingly rely upon developments within fields outside of economics—_e.g._, data science/statistics, enviro. sciences, and remote sensing. however, developments in these fields often take considerable time to settle into the attention and repertoire of economists—particularly when the methods require substantial time and effort to master.
+:::
+
+::: {.column width="5%"}
+<!-- blank -->
+:::
+
+::: {.column width="45%"}
+[> why should data/enviro scientists care?]{.b}
+
+similarly, the policy work, behavioral insights, causal acuity, and general applications of economics often fail to close the loop—quietly residing within academic economic journals, rather than flowing back toward the data and environmental scientists who originally developed the tools, methods, and data products.
+:::
+
+::::
+
+our workshop aims to solve these problems by literally bringing together these experts from across academia, government, and industry.
+
+### team
+
+:::: {.columns}
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="25%"}
+![](photos/team/drawing-rm/baylis.png)
+[patrick baylis](https://www.patrickbaylis.com/)
+<br>
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="25%"}
+![](photos/team/drawing-rm/carleton.png)
+[tamma carleton](https://www.tammacarleton.com/)
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="25%"}
+![](photos/team/drawing-rm/druckenmiller.png)
+[hannah druckenmiller](https://hannahdruckenmiller.com/)
+:::
+
+::: {.column width="10%"}
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="25%"}
+![](photos/team/drawing-rm/mcdermott.png)
+[grant mcdermott](https://grantmcdermott.com/)
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="25%"}
+![](photos/team/drawing-rm/rubin.png)
+[ed rubin](https://edrub.in)
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="25%"}
+![](photos/team/drawing-rm/zou.png)
+[eric zou](https://www.eric-zou.com/)
+:::
+
+::: {.column width="5%"}
+:::
+
+::::
+
+<!-- please contact <a href="mailto:edwardr@uoregon.edu?Subject=TWEEDS" class="email" target="_blank">ed rubin</a> with any additional questions. -->

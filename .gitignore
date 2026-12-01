@@ -1,8 +1,15 @@
-# Files to ignore
+# files to ignore
 *DS_Store
 
-# Local Netlify folder
+# unnecessary image folders
+photos/team/cropped
+photos/team/drawing
+photos/team/originals
+
+# local netlify folder
 .netlify
 
-# Ignore R history
+# ignore r history
 *Rhistory
+/.quarto/
+**/*.quarto_ipynb

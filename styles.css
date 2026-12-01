@@ -1,0 +1,128 @@
+@import url(https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap);
+
+/* css styles */
+
+/* using https://rosepinetheme.com/palette/ */
+
+body {
+  background-color: #faf4ed;
+}
+.sidebar {
+  background-color: #faf4ed;
+}
+
+/* Navbar */
+.navbar{
+  background: #faf4ed;
+}
+.navbar a {
+  color: #dfdad9;
+}
+.navbar a:hover {
+  color: #d7827e;
+}
+.navbar-nav .nav-link.active {
+  color: #797593;
+  font-weight: 700;
+}
+.navbar .quarto-navbar-tools .quarto-navigation-tool {
+  color: #908caa;
+}
+.navbar #quarto-search.type-overlay .aa-Autocomplete svg.aa-SubmitIcon {
+  color: #908caa;
+}
+
+/* Tabs */
+.tab-content {
+  border-left: #fff;
+  border-right: #fff;
+  border-top: #fff;
+  border-bottom: #fff;
+}
+
+/* Fonts */
+body {
+  font-size: 14px;
+  font-family: 'JetBrains Mono';
+  font-weight: 400;
+  color: #797593;
+}
+a {
+  color: #797593;
+  font-weight: 800;
+  text-decoration: underline;
+}
+a:hover {
+  color: #d7827e;
+}
+h1 {
+  font-family: 'JetBrains Mono';
+  color: #797593;
+}
+h2 {
+  font-family: 'JetBrains Mono';
+  color: #797593;
+}
+h3 {
+  font-family: 'JetBrains Mono';
+  color: #797593;
+}
+.dropdown-item {
+  font-size: 13px;
+}
+
+.b {
+  font-weight: 800;
+}
+.it {
+  font-style: italic;
+}
+
+/* Homepage satellite photos */
+.home-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 10fr) minmax(0, 9fr);
+  gap: 2.25rem;
+  margin-inline: 2%;
+}
+.home-copy:only-of-type {
+  grid-column: 1 / -1;
+}
+.home-copy > :last-child > :last-child {
+  margin-bottom: 0;
+}
+.satellite-gallery {
+  display: grid;
+  grid-template-rows: 5fr 2fr 3fr;
+  gap: 0.575rem;
+}
+.satellite-panel {
+  position: relative;
+  overflow: hidden;
+}
+.satellite-panel img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .satellite-panel img + img {
+    animation: satellite-fade-in 900ms ease-in-out;
+  }
+}
+@keyframes satellite-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (max-width: 700px) {
+  .home-layout {
+    grid-template-columns: minmax(0, 1fr);
+    margin-inline: 0;
+  }
+  .satellite-gallery {
+    aspect-ratio: 1;
+  }
+}
