@@ -26,7 +26,7 @@ this year's keynote: [dan hammer](https://www.danham.me/r/), co-founder of [LGND
 
 **submissions are open** and close 15 january 2027
 
-[submit a talk here!!](https://tally.so/r/o9MVGN)
+[submit a talk here!!](https://tally.so/r/o9MVGN){.btn .btn-outline-primary .btn role="button"}
 
 registration will follow shortly thereafter,
 <br>\$100 for students; \$300 for everyone else

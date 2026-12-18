@@ -94,6 +94,21 @@ h3 {
   font-style: italic;
 }
 
+/* Homepage submission button */
+.home-copy .btn-outline-primary {
+  --bs-btn-font-size: 1em;
+  --bs-btn-font-weight: 700;
+  --bs-btn-color: #575279;
+  --bs-btn-border-color: #cecacd;
+  --bs-btn-hover-color: #403d52;
+  --bs-btn-hover-bg: #ebbcba;
+  --bs-btn-hover-border-color: #d7827e;
+  --bs-btn-focus-box-shadow: 0 0 0 3px #575279;
+  --bs-btn-active-color: #faf4ed;
+  --bs-btn-active-bg: #575279;
+  --bs-btn-active-border-color: #575279;
+}
+
 /* Homepage satellite photos */
 .home-layout {
   display: grid;
